@@ -1,0 +1,219 @@
+[
+  {
+    "id": "1",
+    "title": "Modern Art",
+    "image": "/assets/img1.jpg",
+    "price": "₦50,000",
+    "desc": "A vibrant piece of modern art, perfect for contemporary spaces.",
+    "startingBid": 40000,
+    "currentBid": 48000,
+    "auctionEndTime": "2025-09-01T18:00:00Z",
+    "bidHistory": [
+      {
+        "user": "ArtLoverNYC",
+        "amount": 48000,
+        "time": "2025-08-26T18:05:00Z"
+      },
+      { "user": "Tunde", "amount": 45000, "time": "2025-08-26T17:50:00Z" }
+    ],
+    "sellerName": "Gallery 54",
+    "location": "New York, USA",
+    "shippingDetails": "₦5,000 international shipping via FedEx"
+  },
+  {
+    "id": "2",
+    "title": "Classic Portrait",
+    "image": "/assets/img2.jpg",
+    "price": "₦35,000",
+    "desc": "A timeless classic portrait, beautifully framed.",
+    "startingBid": 25000,
+    "currentBid": 32000,
+    "auctionEndTime": "2025-09-01T18:00:00Z",
+    "bidHistory": [
+      {
+        "user": "VintageQueen88",
+        "amount": 32000,
+        "time": "2025-08-26T18:05:00Z"
+      },
+      { "user": "Chika", "amount": 28000, "time": "2025-08-26T17:50:00Z" }
+    ],
+    "sellerName": "Portraits & Co.",
+    "location": "Cape Town, South Africa",
+    "shippingDetails": "₦2,500 nationwide"
+  },
+  {
+    "id": "3",
+    "title": "Abstract Colors",
+    "image": "/assets/img3.jpg",
+    "price": "₦42,000",
+    "desc": "An abstract painting with bold colors and dynamic shapes.",
+    "startingBid": 30000,
+    "currentBid": 39000,
+    "auctionEndTime": "2025-09-02T20:00:00Z",
+    "bidHistory": [
+      {
+        "user": "TokyoCollector",
+        "amount": 39000,
+        "time": "2025-08-26T19:10:00Z"
+      },
+      { "user": "Daniella", "amount": 36000, "time": "2025-08-26T18:45:00Z" }
+    ],
+    "sellerName": "ColorBurst Studio",
+    "location": "Tokyo, Japan",
+    "shippingDetails": "₦3,000 via DHL Express"
+  },
+  {
+    "id": "4",
+    "title": "Nature's Beauty",
+    "image": "/assets/img4.jpg",
+    "price": "₦28,000",
+    "desc": "A serene landscape capturing the beauty of nature.",
+    "startingBid": 20000,
+    "currentBid": 26000,
+    "auctionEndTime": "2025-09-03T17:00:00Z",
+    "bidHistory": [
+      { "user": "EcoMuse", "amount": 26000, "time": "2025-08-26T20:00:00Z" },
+      { "user": "Emeka", "amount": 23000, "time": "2025-08-26T19:30:00Z" }
+    ],
+    "sellerName": "GreenFrame Gallery",
+    "location": "Ibadan, Nigeria",
+    "shippingDetails": "₦1,500 standard shipping"
+  },
+  {
+    "id": "5",
+    "title": "Urban Expression",
+    "image": "/assets/img5.jpg",
+    "price": "₦60,000",
+    "desc": "A bold urban art piece reflecting city life.",
+    "startingBid": 50000,
+    "currentBid": 57000,
+    "auctionEndTime": "2025-09-04T19:00:00Z",
+    "bidHistory": [
+      { "user": "Urbanite", "amount": 57000, "time": "2025-08-27T10:00:00Z" },
+      { "user": "LagosArt", "amount": 52000, "time": "2025-08-27T09:30:00Z" }
+    ],
+    "sellerName": "Urban Gallery",
+    "location": "Lagos, Nigeria",
+    "shippingDetails": "₦2,000 local delivery"
+  },
+  {
+    "id": "6",
+    "title": "Sunset Over Water",
+    "image": "/assets/img6.jpg",
+    "price": "₦38,000",
+    "desc": "A calming sunset scene over a tranquil lake.",
+    "startingBid": 30000,
+    "currentBid": 34000,
+    "auctionEndTime": "2025-09-05T18:00:00Z",
+    "bidHistory": [
+      {
+        "user": "PeacefulSoul",
+        "amount": 34000,
+        "time": "2025-08-27T12:00:00Z"
+      }
+    ],
+    "sellerName": "Sunset Studio",
+    "location": "Accra, Ghana",
+    "shippingDetails": "₦2,500 regional shipping"
+  },
+  {
+    "id": "7",
+    "title": "Golden Heritage",
+    "image": "/assets/img7.jpeg",
+    "price": "₦55,000",
+    "desc": "A rich, gold-themed painting celebrating African heritage.",
+    "startingBid": 45000,
+    "currentBid": 51000,
+    "auctionEndTime": "2025-09-06T20:00:00Z",
+    "bidHistory": [
+      { "user": "HeritageFan", "amount": 51000, "time": "2025-08-27T15:00:00Z" }
+    ],
+    "sellerName": "Heritage Arts",
+    "location": "Dakar, Senegal",
+    "shippingDetails": "₦3,000 international"
+  },
+  {
+    "id": "8",
+    "title": "Blue Harmony",
+    "image": "/assets/img8.jpeg",
+    "price": "₦44,000",
+    "desc": "A soothing abstract in blue tones.",
+    "startingBid": 35000,
+    "currentBid": 41000,
+    "auctionEndTime": "2025-09-07T17:00:00Z",
+    "bidHistory": [
+      { "user": "BlueSky", "amount": 41000, "time": "2025-08-27T16:00:00Z" }
+    ],
+    "sellerName": "Blue Gallery",
+    "location": "London, UK",
+    "shippingDetails": "₦4,000 international"
+  },
+  {
+    "id": "9",
+    "title": "Festival of Colors",
+    "image": "/assets/img9.jpeg",
+    "price": "₦48,000",
+    "desc": "A festive, colorful painting inspired by world cultures.",
+    "startingBid": 38000,
+    "currentBid": 43000,
+    "auctionEndTime": "2025-09-08T18:00:00Z",
+    "bidHistory": [
+      { "user": "FestiveArt", "amount": 43000, "time": "2025-08-27T17:00:00Z" }
+    ],
+    "sellerName": "Festival Arts",
+    "location": "Rio de Janeiro, Brazil",
+    "shippingDetails": "₦5,000 worldwide"
+  },
+  {
+    "id": "10",
+    "title": "Mystic Forest",
+    "image": "/assets/img10.jpeg",
+    "price": "₦52,000",
+    "desc": "A mysterious forest scene with deep greens and shadows.",
+    "startingBid": 42000,
+    "currentBid": 48000,
+    "auctionEndTime": "2025-09-09T19:00:00Z",
+    "bidHistory": [
+      {
+        "user": "ForestWalker",
+        "amount": 48000,
+        "time": "2025-08-27T18:00:00Z"
+      }
+    ],
+    "sellerName": "Mystic Gallery",
+    "location": "Vancouver, Canada",
+    "shippingDetails": "₦4,500 international"
+  },
+  {
+    "id": "11",
+    "title": "Royalty",
+    "image": "/assets/img11.jpeg",
+    "price": "₦70,000",
+    "desc": "A regal portrait in rich purples and golds.",
+    "startingBid": 60000,
+    "currentBid": 67000,
+    "auctionEndTime": "2025-09-10T20:00:00Z",
+    "bidHistory": [
+      { "user": "RoyalFan", "amount": 67000, "time": "2025-08-27T19:00:00Z" }
+    ],
+    "sellerName": "Royal Arts",
+    "location": "Abuja, Nigeria",
+    "shippingDetails": "₦2,000 local"
+  },
+  {
+    "id": "12",
+    "title": "Dreamscape",
+    "image": "/assets/img12.jpeg",
+    "price": "₦62,000",
+    "desc": "A surreal dreamscape with floating shapes.",
+    "startingBid": 50000,
+    "currentBid": 59000,
+    "auctionEndTime": "2025-09-11T21:00:00Z",
+    "bidHistory": [
+      { "user": "Dreamer", "amount": 59000, "time": "2025-08-27T20:00:00Z" }
+    ],
+    "sellerName": "Dream Studio",
+    "location": "Paris, France",
+    "shippingDetails": "₦6,000 international"
+  }
+]

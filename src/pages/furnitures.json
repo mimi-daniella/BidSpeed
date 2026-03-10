@@ -1,0 +1,83 @@
+ [
+   {
+     "id": 7,
+     "title": "Elegant Sofa",
+     "image": "/assets/furniture1.jpg",
+     "date": "2025-07-08",
+     "status": "Upcoming",
+     "price": "₦120,000",
+     "desc": "A luxurious and comfortable sofa for your living room.",
+     "startingBid": 30000,
+     "currentBid": 52000,
+     "auctionEndTime": "2025-09-10T18:00:00Z",
+     "bidHistory": [
+       { "user": "LuxeLover", "amount": 40000, "time": "2025-08-26T09:00:00Z" },
+       { "user": "Daniella", "amount": 52000, "time": "2025-08-26T10:15:00Z" }
+     ],
+     "sellerName": "Royal Interiors",
+     "location": "Abuja, Nigeria",
+     "shippingDetails": "₦5,000 nationwide"
+   },
+   {
+     "id": 8,
+     "title": "Wooden Chair",
+     "image": "/assets/furniture2.jpg",
+     "date": "2025-07-09",
+     "status": "Completed",
+     "price": "₦18,000",
+     "desc": "A handcrafted wooden chair with a classic design.",
+     "startingBid": 5000,
+     "currentBid": 18000,
+     "auctionEndTime": "2025-07-09T17:00:00Z",
+     "bidHistory": [
+       {
+         "user": "WoodWhisperer",
+         "amount": 12000,
+         "time": "2025-07-08T14:00:00Z"
+       },
+       { "user": "AntiqueFan", "amount": 18000, "time": "2025-07-09T09:30:00Z" }
+     ],
+     "sellerName": "Heritage Crafts",
+     "location": "Ibadan, Nigeria",
+     "shippingDetails": "₦2,000 local delivery"
+   },
+   {
+     "id": 18,
+     "title": "Classic Furniture Set",
+     "image": "/assets/furniture3.jpg",
+     "date": "2025-07-18",
+     "status": "Upcoming",
+     "price": "₦180,000",
+     "desc": "Make your home a palace! Strict: Classic furniture set, crafted with premium materials.",
+     "startingBid": 45000,
+     "currentBid": 45000,
+     "auctionEndTime": "2025-09-12T20:00:00Z",
+     "bidHistory": [],
+     "sellerName": "Palace Living",
+     "location": "Lagos, Nigeria",
+     "shippingDetails": "₦6,000 premium delivery"
+   },
+   {
+     "id": 19,
+     "title": "Modern Lounge Chair",
+     "image": "/assets/furniture4.jpg",
+     "date": "2025-08-25",
+     "status": "Live",
+     "price": "₦75,000",
+     "desc": "Sit back and relax in style! Strict: Modern lounge chair, ergonomic and stylish.",
+     "startingBid": 15000,
+     "currentBid": 26000,
+     "auctionEndTime": "2025-09-13T15:00:00Z",
+     "bidHistory": [
+       {
+         "user": "DesignDiva",
+         "amount": 20000,
+         "time": "2025-08-26T11:00:00Z"
+       },
+       { "user": "Daniella", "amount": 26000, "time": "2025-08-26T11:45:00Z" }
+     ],
+     "sellerName": "Urban Nest",
+     "location": "Port Harcourt, Nigeria",
+     "shippingDetails": "₦3,000 via DHL Express"
+   }
+ ]

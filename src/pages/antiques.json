@@ -1,0 +1,135 @@
+[
+  {
+    "id": "1",
+    "title": "Victorian Mantel Clock",
+    "image": "/assets/antique1.jpg",
+    "price": "₦85,000",
+    "desc": "A beautifully preserved Victorian-era mantel clock with intricate woodwork and brass details.",
+    "startingBid": 60000,
+    "currentBid": 72000,
+    "auctionEndTime": "2025-09-12T18:00:00Z",
+    "bidHistory": [
+      { "user": "AntiqueFan", "amount": 70000, "time": "2025-08-27T12:00:00Z" },
+      { "user": "OldTimer", "amount": 72000, "time": "2025-08-27T13:00:00Z" }
+    ],
+    "sellerName": "Timeless Antiques",
+    "location": "London, UK",
+    "shippingDetails": "₦7,000 international shipping"
+  },
+  {
+    "id": "2",
+    "title": "Colonial Brass Telescope",
+    "image": "/assets/antique2.jpg",
+    "price": "₦65,000",
+    "desc": "A rare colonial-era brass telescope, fully functional and mounted on a wooden tripod.",
+    "startingBid": 50000,
+    "currentBid": 60000,
+    "auctionEndTime": "2025-09-13T20:00:00Z",
+    "bidHistory": [
+      { "user": "StarGazer", "amount": 60000, "time": "2025-08-27T15:00:00Z" }
+    ],
+    "sellerName": "Heritage Finds",
+    "location": "Cape Town, South Africa",
+    "shippingDetails": "₦6,000 international shipping"
+  },
+  {
+    "id": "3",
+    "title": "Art Deco Vase",
+    "image": "/assets/antique3.jpg",
+    "price": "₦48,000",
+    "desc": "A stunning Art Deco ceramic vase with geometric patterns and vibrant colors.",
+    "startingBid": 35000,
+    "currentBid": 42000,
+    "auctionEndTime": "2025-09-14T17:00:00Z",
+    "bidHistory": [
+      { "user": "DecoLover", "amount": 42000, "time": "2025-08-27T16:00:00Z" }
+    ],
+    "sellerName": "Vintage Vault",
+    "location": "Lagos, Nigeria",
+    "shippingDetails": "₦3,500 local delivery"
+  },
+  {
+    "id": "4",
+    "title": "Edwardian Silver Cutlery Set",
+    "image": "/assets/antique4.jpg",
+    "price": "₦120,000",
+    "desc": "A complete Edwardian silver cutlery set in original velvet-lined box.",
+    "startingBid": 90000,
+    "currentBid": 105000,
+    "auctionEndTime": "2025-09-15T19:00:00Z",
+    "bidHistory": [
+      {
+        "user": "SilverCollector",
+        "amount": 105000,
+        "time": "2025-08-27T18:00:00Z"
+      }
+    ],
+    "sellerName": "Silver & Sons",
+    "location": "Abuja, Nigeria",
+    "shippingDetails": "₦5,000 nationwide"
+  },
+  {
+    "id": "5",
+    "title": "Antique Persian Rug",
+    "image": "/assets/img13.jpeg",
+    "price": "₦200,000",
+    "desc": "A handwoven Persian rug from the early 1900s, featuring intricate floral motifs.",
+    "startingBid": 150000,
+    "currentBid": 170000,
+    "auctionEndTime": "2025-09-16T20:00:00Z",
+    "bidHistory": [
+      { "user": "RugMaster", "amount": 170000, "time": "2025-08-27T20:00:00Z" }
+    ],
+    "sellerName": "Oriental Carpets",
+    "location": "Tehran, Iran",
+    "shippingDetails": "₦10,000 international"
+  },
+  {
+    "id": "6",
+    "title": "Vintage Typewriter",
+    "image": "/assets/img14.jpeg",
+    "price": "₦38,000",
+    "desc": "A classic Remington typewriter in working condition, perfect for collectors.",
+    "startingBid": 25000,
+    "currentBid": 32000,
+    "auctionEndTime": "2025-09-17T18:00:00Z",
+    "bidHistory": [
+      { "user": "WriterGuy", "amount": 32000, "time": "2025-08-27T21:00:00Z" }
+    ],
+    "sellerName": "Retro Office",
+    "location": "Berlin, Germany",
+    "shippingDetails": "₦4,000 via UPS"
+  },
+  {
+    "id": "7",
+    "title": "Antique Oil Lamp",
+    "image": "/assets/img15.jpeg",
+    "price": "₦22,000",
+    "desc": "A brass oil lamp from the 19th century, still functional and well-preserved.",
+    "startingBid": 15000,
+    "currentBid": 18000,
+    "auctionEndTime": "2025-09-18T17:00:00Z",
+    "bidHistory": [
+      { "user": "LampLover", "amount": 18000, "time": "2025-08-27T22:00:00Z" }
+    ],
+    "sellerName": "Antique Lights",
+    "location": "Cairo, Egypt",
+    "shippingDetails": "₦3,000 international"
+  },
+  {
+    "id": "8",
+    "title": "Antique Oil Lamp (Variant)",
+    "image": "/assets/img15 (2).jpeg",
+    "price": "₦24,000",
+    "desc": "A rare variant of the classic oil lamp, with unique engravings.",
+    "startingBid": 17000,
+    "currentBid": 21000,
+    "auctionEndTime": "2025-09-19T16:00:00Z",
+    "bidHistory": [
+      { "user": "LampFan", "amount": 21000, "time": "2025-08-27T23:00:00Z" }
+    ],
+    "sellerName": "Antique Lights",
+    "location": "Cairo, Egypt",
+    "shippingDetails": "₦3,000 international"
+  }
+]

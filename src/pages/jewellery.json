@@ -1,0 +1,79 @@
+[
+  {
+    "id": 22,
+    "title": "Elegant Jewel",
+    "image": "/assets/jewel1.jpg",
+    "date": "2025-07-30",
+    "status": "Live",
+    "price": "₦210,000",
+    "desc": "Shine like royalty! Strict: Elegant jewel, certified and appraised.",
+    "startingBid": 50000,
+    "currentBid": 92000,
+    "auctionEndTime": "2025-09-10T18:00:00Z",
+    "bidHistory": [
+      { "user": "GemQueen", "amount": 70000, "time": "2025-08-26T09:00:00Z" },
+      { "user": "Daniella", "amount": 92000, "time": "2025-08-26T10:15:00Z" }
+    ],
+    "sellerName": "Crown & Sparkle",
+    "location": "Lagos, Nigeria",
+    "shippingDetails": "₦4,000 insured delivery"
+  },
+  {
+    "id": 23,
+    "title": "Vintage Necklace",
+    "image": "/assets/jewel2.jpg",
+    "date": "2025-08-14",
+    "status": "Upcoming",
+    "price": "₦170,000",
+    "desc": "Wear history around your neck! Strict: Vintage necklace, rare and valuable.",
+    "startingBid": 30000,
+    "currentBid": 30000,
+    "auctionEndTime": "2025-09-12T20:00:00Z",
+    "bidHistory": [],
+    "sellerName": "Timeless Trinkets",
+    "location": "Abuja, Nigeria",
+    "shippingDetails": "₦3,000 nationwide"
+  },
+  {
+    "id": 24,
+    "title": "Diamond Ring",
+    "image": "/assets/jewel3.jpg",
+    "date": "2025-09-22",
+    "status": "Live",
+    "price": "₦350,000",
+    "desc": "Put a ring on it! Strict: Diamond ring, clarity and cut certified.",
+    "startingBid": 80000,
+    "currentBid": 145000,
+    "auctionEndTime": "2025-09-13T15:00:00Z",
+    "bidHistory": [
+      {
+        "user": "RingMaster",
+        "amount": 100000,
+        "time": "2025-08-26T11:00:00Z"
+      },
+      { "user": "Daniella", "amount": 145000, "time": "2025-08-26T11:45:00Z" }
+    ],
+    "sellerName": "Diamond District",
+    "location": "Port Harcourt, Nigeria",
+    "shippingDetails": "₦5,000 via DHL Express"
+  },
+  {
+    "id": 25,
+    "title": "Golden Bracelet",
+    "image": "/assets/jewel4.jpg",
+    "date": "2025-10-10",
+    "status": "Completed",
+    "price": "₦140,000",
+    "desc": "Bling for your wrist! Strict: Golden bracelet, hallmarked and authenticated.",
+    "startingBid": 25000,
+    "currentBid": 140000,
+    "auctionEndTime": "2025-08-20T17:00:00Z",
+    "bidHistory": [
+      { "user": "GoldRush", "amount": 95000, "time": "2025-08-19T14:30:00Z" },
+      { "user": "Daniella", "amount": 140000, "time": "2025-08-20T09:10:00Z" }
+    ],
+    "sellerName": "Golden Touch",
+    "location": "Benin City, Nigeria",
+    "shippingDetails": "₦2,500 local courier"
+  }
+]
