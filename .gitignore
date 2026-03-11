@@ -26,9 +26,4 @@ Documentation/Video Documentation.mp4
 
 
 #Ignore commom image formats 
-*.png
-*.jpg
-*.jpeg
-*.gif
-*.bmp
-*.webp
+
