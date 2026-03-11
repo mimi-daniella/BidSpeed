@@ -1,5 +1,5 @@
 import React from "react";
-import MissionAndLeaders from "../components/MissionAndLeaders";
+import MissionAndLeaders from "../components/MissionandLeaders";
 import "./About.css";
 
 const About = () => (
@@ -20,7 +20,7 @@ const About = () => (
           exciting for everyone.
         </p>
         <p className="text-muted mb-4" style={{ maxWidth: 700 }}>
-        <strong>Email:</strong> info@bidSpeed.com
+          <strong>Email:</strong> info@bidSpeed.com
           <br />
           <strong>Address:</strong> 123 Auction Lane, Lagos, Nigeria
           <br />
@@ -93,7 +93,10 @@ const About = () => (
                   >
                     +234 800 000 0000
                   </a>
-                  <a href="tel:+2348000000000" className="text-decoration-none text-dark">
+                  <a
+                    href="tel:+2348000000000"
+                    className="text-decoration-none text-dark"
+                  >
                     +234 816 945 3274 | +234 925 118 9230
                   </a>
                 </li>
@@ -111,9 +114,14 @@ const About = () => (
                 Get in Touch
               </h3>
               <form>
-                <h3 className="fw-bold mb-4" style={{ color: "#11998e" }}>Feedback</h3>
+                <h3 className="fw-bold mb-4" style={{ color: "#11998e" }}>
+                  Feedback
+                </h3>
                 <div className="mb-3">
-                  <label className="form-label fw-semibold" htmlFor="contactName">
+                  <label
+                    className="form-label fw-semibold"
+                    htmlFor="contactName"
+                  >
                     Name
                   </label>
                   <input
@@ -126,7 +134,10 @@ const About = () => (
                   />
                 </div>
                 <div className="mb-3">
-                  <label className="form-label fw-semibold" htmlFor="contactEmail">
+                  <label
+                    className="form-label fw-semibold"
+                    htmlFor="contactEmail"
+                  >
                     Email
                   </label>
                   <input
@@ -139,7 +150,10 @@ const About = () => (
                   />
                 </div>
                 <div className="mb-3">
-                  <label className="form-label fw-semibold" htmlFor="contactMessage">
+                  <label
+                    className="form-label fw-semibold"
+                    htmlFor="contactMessage"
+                  >
                     Message
                   </label>
                   <textarea
@@ -152,7 +166,11 @@ const About = () => (
                   ></textarea>
                 </div>
                 <div className="d-grid">
-                  <button type="submit" className="btn btn-success fw-bold py-2" style={{ borderRadius: 20 }}>
+                  <button
+                    type="submit"
+                    className="btn btn-success fw-bold py-2"
+                    style={{ borderRadius: 20 }}
+                  >
                     <i className="bi bi-send me-2"></i>
                     Send Message
                   </button>
@@ -160,7 +178,7 @@ const About = () => (
               </form>
             </div>
           </div>
-      {/* End Contact Section */}
+          {/* End Contact Section */}
         </div>
       </div>
     </div>
