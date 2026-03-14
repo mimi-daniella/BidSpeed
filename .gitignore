@@ -26,4 +26,6 @@ Documentation/Video Documentation.mp4
 
 
 #Ignore commom image formats 
-
+*.mp4
+node_modules/
+dist/
